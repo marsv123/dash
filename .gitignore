@@ -1,0 +1,27 @@
+.env
+__pycache__/
+*.pyc
+
+# Runtime data
+data/qdrant/
+data/cost_history.json
+data/langgraph_checkpoints.db*
+data/schedules.json
+data/preferences.json
+data/logs/
+data/aider/
+data/*.db
+data/*.json
+!data/.gitkeep
+
+# Windows artifact
+nul
+
+# Junk / temp files
+*swarm_result*.json
+*swarm_test*.json
+*dash_test*.json
+sprint*_spec.txt
+COMPREHENSIVE_CODEBASE_REVIEW.md
+CRITICAL_FIXES.py
+PARANOID_REVIEW_CHANGELOG.md
